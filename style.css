@@ -1,0 +1,156 @@
+/* General Styling */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f2f9f5;
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+/* Header */
+header {
+  background-color: #2e8b57;
+  color: white;
+  text-align: center;
+  padding: 40px 20px;
+}
+header h1 {
+  margin-bottom: 10px;
+}
+.tagline {
+  font-size: 1.1em;
+}
+
+/* Sections */
+section {
+  padding: 40px 20px;
+  text-align: center;
+  border-bottom: 1px solid #ddd;
+}
+h2 {
+  color: #2e8b57;
+  margin-bottom: 20px;
+}
+
+/* Buttons */
+button {
+  background-color: #2e8b57;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 20px;
+  margin: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+button:hover {
+  background-color: #3cb371;
+}
+
+/* Images */
+.section-img {
+  width: 60%;
+  max-width: 400px;
+  border-radius: 12px;
+  margin: 15px 0;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Make circuit diagram larger and responsive */
+.circuit .section-img {
+  width: 90%;
+  max-width: 1000px; /* allow a large view on desktop */
+  border-radius: 8px;
+}
+
+@media (max-width: 640px) {
+  .circuit .section-img { width: 100%; max-width: 100%; }
+}
+
+/* Status Text */
+#statusText {
+  margin-top: 20px;
+  font-size: 1.1em;
+  font-weight: bold;
+  color: #444;
+}
+
+/* About Me */
+.about {
+  background-color: #e8f5e9;
+}
+.profile-img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  margin: 15px auto;
+  display: block;
+  box-shadow: 0 0 8px rgba(0,0,0,0.2);
+}
+
+/* Team Section */
+.team ul {
+  list-style-type: none;
+  padding: 0;
+}
+.team li {
+  margin: 8px 0;
+}
+
+/* Team photo grid */
+.team-grid {
+  display: flex;
+  gap: 28px;
+  justify-content: center;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  margin-top: 12px;
+}
+.member {
+  width: 220px;
+  text-align: center;
+  background: white;
+  padding: 12px;
+  border-radius: 10px;
+  box-shadow: 0 6px 16px rgba(16,24,40,0.06);
+}
+.member-photo {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  object-fit: cover;
+  display: block;
+  margin: 0 auto 10px auto;
+  border: 4px solid #f1f7f3;
+}
+
+.member h3 { margin: 6px 0 2px 0; font-size: 1.05em; }
+.member .ra { color: #666; font-size: 0.95em; margin: 0 }
+
+@media (max-width: 640px) {
+  .member { width: 100%; max-width: 320px; }
+}
+
+/* Footer */
+footer {
+  background-color: #2e8b57;
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+  font-size: 0.9em;
+}
+
+/* Documents section */
+.documents { padding: 28px 20px; background: #fff; margin: 18px auto; max-width: 980px; border-radius:8px; box-shadow:0 6px 18px rgba(12,23,52,0.04); }
+.documents h2 { color: #2e8b57; }
+.upload-row { display:flex; justify-content:center; margin-top:12px }
+.upload-row input[type="file"] { padding:8px; border-radius:6px; }
+.file-list { margin-top:12px; max-width:760px; margin-left:auto; margin-right:auto; text-align:left }
+.file-item { display:flex; align-items:center; justify-content:space-between; background:#f8faf8; padding:8px 12px; border-radius:6px; margin-bottom:8px; border:1px solid #eef6ee }
+.file-item .meta { font-size:0.95em; color:#333 }
+.file-item .size { color:#666; font-size:0.85em }
+.file-item a { color:#2e8b57; text-decoration:none; margin-left:12px }
+.file-item a:hover { text-decoration:underline }
+
+.doc-link.missing { color:#b91c1c; pointer-events:none; }
+.documents .note { color:#555; font-size:0.95em; margin-top:8px }
